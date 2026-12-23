@@ -4,6 +4,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0014-longest-common-prefix](https://github.com/Nabanita19-code/DSA_PRACTICE/tree/master/0014-longest-common-prefix) |
 | [0027-remove-element](https://github.com/Nabanita19-code/DSA_PRACTICE/tree/master/0027-remove-element) |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/Nabanita19-code/DSA_PRACTICE/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0035-search-insert-position](https://github.com/Nabanita19-code/DSA_PRACTICE/tree/master/0035-search-insert-position) |
@@ -97,6 +98,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 |  |
 | ------- |
+| [0014-longest-common-prefix](https://github.com/Nabanita19-code/DSA_PRACTICE/tree/master/0014-longest-common-prefix) |
 | [0125-valid-palindrome](https://github.com/Nabanita19-code/DSA_PRACTICE/tree/master/0125-valid-palindrome) |
 | [0242-valid-anagram](https://github.com/Nabanita19-code/DSA_PRACTICE/tree/master/0242-valid-anagram) |
 | [0344-reverse-string](https://github.com/Nabanita19-code/DSA_PRACTICE/tree/master/0344-reverse-string) |
@@ -140,4 +142,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0567-permutation-in-string](https://github.com/Nabanita19-code/DSA_PRACTICE/tree/master/0567-permutation-in-string) |
+## Trie
+|  |
+| ------- |
+| [0014-longest-common-prefix](https://github.com/Nabanita19-code/DSA_PRACTICE/tree/master/0014-longest-common-prefix) |
 <!---LeetCode Topics End-->
