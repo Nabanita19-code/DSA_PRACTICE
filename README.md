@@ -106,6 +106,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0344-reverse-string](https://github.com/Nabanita19-code/DSA_PRACTICE/tree/master/0344-reverse-string) |
 | [0387-first-unique-character-in-a-string](https://github.com/Nabanita19-code/DSA_PRACTICE/tree/master/0387-first-unique-character-in-a-string) |
 | [0567-permutation-in-string](https://github.com/Nabanita19-code/DSA_PRACTICE/tree/master/0567-permutation-in-string) |
+| [0796-rotate-string](https://github.com/Nabanita19-code/DSA_PRACTICE/tree/master/0796-rotate-string) |
 | [1910-remove-all-occurrences-of-a-substring](https://github.com/Nabanita19-code/DSA_PRACTICE/tree/master/1910-remove-all-occurrences-of-a-substring) |
 ## Queue
 |  |
@@ -148,4 +149,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0014-longest-common-prefix](https://github.com/Nabanita19-code/DSA_PRACTICE/tree/master/0014-longest-common-prefix) |
+## String Matching
+|  |
+| ------- |
+| [0796-rotate-string](https://github.com/Nabanita19-code/DSA_PRACTICE/tree/master/0796-rotate-string) |
 <!---LeetCode Topics End-->
