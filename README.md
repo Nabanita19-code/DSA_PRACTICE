@@ -66,6 +66,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0242-valid-anagram](https://github.com/Nabanita19-code/DSA_PRACTICE/tree/master/0242-valid-anagram) |
 | [0349-intersection-of-two-arrays](https://github.com/Nabanita19-code/DSA_PRACTICE/tree/master/0349-intersection-of-two-arrays) |
 | [0414-third-maximum-number](https://github.com/Nabanita19-code/DSA_PRACTICE/tree/master/0414-third-maximum-number) |
+| [0451-sort-characters-by-frequency](https://github.com/Nabanita19-code/DSA_PRACTICE/tree/master/0451-sort-characters-by-frequency) |
 | [0747-largest-number-at-least-twice-of-others](https://github.com/Nabanita19-code/DSA_PRACTICE/tree/master/0747-largest-number-at-least-twice-of-others) |
 | [0905-sort-array-by-parity](https://github.com/Nabanita19-code/DSA_PRACTICE/tree/master/0905-sort-array-by-parity) |
 ## Prefix Sum
@@ -101,6 +102,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0242-valid-anagram](https://github.com/Nabanita19-code/DSA_PRACTICE/tree/master/0242-valid-anagram) |
 | [0349-intersection-of-two-arrays](https://github.com/Nabanita19-code/DSA_PRACTICE/tree/master/0349-intersection-of-two-arrays) |
 | [0387-first-unique-character-in-a-string](https://github.com/Nabanita19-code/DSA_PRACTICE/tree/master/0387-first-unique-character-in-a-string) |
+| [0451-sort-characters-by-frequency](https://github.com/Nabanita19-code/DSA_PRACTICE/tree/master/0451-sort-characters-by-frequency) |
 | [0567-permutation-in-string](https://github.com/Nabanita19-code/DSA_PRACTICE/tree/master/0567-permutation-in-string) |
 ## String
 |  |
@@ -112,6 +114,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0242-valid-anagram](https://github.com/Nabanita19-code/DSA_PRACTICE/tree/master/0242-valid-anagram) |
 | [0344-reverse-string](https://github.com/Nabanita19-code/DSA_PRACTICE/tree/master/0344-reverse-string) |
 | [0387-first-unique-character-in-a-string](https://github.com/Nabanita19-code/DSA_PRACTICE/tree/master/0387-first-unique-character-in-a-string) |
+| [0451-sort-characters-by-frequency](https://github.com/Nabanita19-code/DSA_PRACTICE/tree/master/0451-sort-characters-by-frequency) |
 | [0567-permutation-in-string](https://github.com/Nabanita19-code/DSA_PRACTICE/tree/master/0567-permutation-in-string) |
 | [0796-rotate-string](https://github.com/Nabanita19-code/DSA_PRACTICE/tree/master/0796-rotate-string) |
 | [1910-remove-all-occurrences-of-a-substring](https://github.com/Nabanita19-code/DSA_PRACTICE/tree/master/1910-remove-all-occurrences-of-a-substring) |
@@ -125,6 +128,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0169-majority-element](https://github.com/Nabanita19-code/DSA_PRACTICE/tree/master/0169-majority-element) |
 | [0229-majority-element-ii](https://github.com/Nabanita19-code/DSA_PRACTICE/tree/master/0229-majority-element-ii) |
 | [0387-first-unique-character-in-a-string](https://github.com/Nabanita19-code/DSA_PRACTICE/tree/master/0387-first-unique-character-in-a-string) |
+| [0451-sort-characters-by-frequency](https://github.com/Nabanita19-code/DSA_PRACTICE/tree/master/0451-sort-characters-by-frequency) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -160,4 +164,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0796-rotate-string](https://github.com/Nabanita19-code/DSA_PRACTICE/tree/master/0796-rotate-string) |
+## Heap (Priority Queue)
+|  |
+| ------- |
+| [0451-sort-characters-by-frequency](https://github.com/Nabanita19-code/DSA_PRACTICE/tree/master/0451-sort-characters-by-frequency) |
+## Bucket Sort
+|  |
+| ------- |
+| [0451-sort-characters-by-frequency](https://github.com/Nabanita19-code/DSA_PRACTICE/tree/master/0451-sort-characters-by-frequency) |
 <!---LeetCode Topics End-->
