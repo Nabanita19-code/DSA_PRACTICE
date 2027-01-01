@@ -4,6 +4,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0011-container-with-most-water](https://github.com/Nabanita19-code/DSA_PRACTICE/tree/master/0011-container-with-most-water) |
 | [0014-longest-common-prefix](https://github.com/Nabanita19-code/DSA_PRACTICE/tree/master/0014-longest-common-prefix) |
 | [0027-remove-element](https://github.com/Nabanita19-code/DSA_PRACTICE/tree/master/0027-remove-element) |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/Nabanita19-code/DSA_PRACTICE/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
@@ -37,6 +38,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Two Pointers
 |  |
 | ------- |
+| [0011-container-with-most-water](https://github.com/Nabanita19-code/DSA_PRACTICE/tree/master/0011-container-with-most-water) |
 | [0027-remove-element](https://github.com/Nabanita19-code/DSA_PRACTICE/tree/master/0027-remove-element) |
 | [0088-merge-sorted-array](https://github.com/Nabanita19-code/DSA_PRACTICE/tree/master/0088-merge-sorted-array) |
 | [0125-valid-palindrome](https://github.com/Nabanita19-code/DSA_PRACTICE/tree/master/0125-valid-palindrome) |
@@ -185,4 +187,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0128-longest-consecutive-sequence](https://github.com/Nabanita19-code/DSA_PRACTICE/tree/master/0128-longest-consecutive-sequence) |
+## Greedy
+|  |
+| ------- |
+| [0011-container-with-most-water](https://github.com/Nabanita19-code/DSA_PRACTICE/tree/master/0011-container-with-most-water) |
 <!---LeetCode Topics End-->
