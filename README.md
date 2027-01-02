@@ -28,6 +28,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0867-transpose-matrix](https://github.com/Nabanita19-code/DSA_PRACTICE/tree/master/0867-transpose-matrix) |
 | [0875-koko-eating-bananas](https://github.com/Nabanita19-code/DSA_PRACTICE/tree/master/0875-koko-eating-bananas) |
 | [0905-sort-array-by-parity](https://github.com/Nabanita19-code/DSA_PRACTICE/tree/master/0905-sort-array-by-parity) |
+| [1004-max-consecutive-ones-iii](https://github.com/Nabanita19-code/DSA_PRACTICE/tree/master/1004-max-consecutive-ones-iii) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/Nabanita19-code/DSA_PRACTICE/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1380-lucky-numbers-in-a-matrix](https://github.com/Nabanita19-code/DSA_PRACTICE/tree/master/1380-lucky-numbers-in-a-matrix) |
 | [1431-kids-with-the-greatest-number-of-candies](https://github.com/Nabanita19-code/DSA_PRACTICE/tree/master/1431-kids-with-the-greatest-number-of-candies) |
@@ -81,6 +82,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0303-range-sum-query-immutable](https://github.com/Nabanita19-code/DSA_PRACTICE/tree/master/0303-range-sum-query-immutable) |
 | [0560-subarray-sum-equals-k](https://github.com/Nabanita19-code/DSA_PRACTICE/tree/master/0560-subarray-sum-equals-k) |
 | [0724-find-pivot-index](https://github.com/Nabanita19-code/DSA_PRACTICE/tree/master/0724-find-pivot-index) |
+| [1004-max-consecutive-ones-iii](https://github.com/Nabanita19-code/DSA_PRACTICE/tree/master/1004-max-consecutive-ones-iii) |
 | [1480-running-sum-of-1d-array](https://github.com/Nabanita19-code/DSA_PRACTICE/tree/master/1480-running-sum-of-1d-array) |
 ## Binary Search
 |  |
@@ -90,6 +92,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0069-sqrtx](https://github.com/Nabanita19-code/DSA_PRACTICE/tree/master/0069-sqrtx) |
 | [0349-intersection-of-two-arrays](https://github.com/Nabanita19-code/DSA_PRACTICE/tree/master/0349-intersection-of-two-arrays) |
 | [0875-koko-eating-bananas](https://github.com/Nabanita19-code/DSA_PRACTICE/tree/master/0875-koko-eating-bananas) |
+| [1004-max-consecutive-ones-iii](https://github.com/Nabanita19-code/DSA_PRACTICE/tree/master/1004-max-consecutive-ones-iii) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -170,6 +173,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/Nabanita19-code/DSA_PRACTICE/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0567-permutation-in-string](https://github.com/Nabanita19-code/DSA_PRACTICE/tree/master/0567-permutation-in-string) |
+| [1004-max-consecutive-ones-iii](https://github.com/Nabanita19-code/DSA_PRACTICE/tree/master/1004-max-consecutive-ones-iii) |
 ## Trie
 |  |
 | ------- |
